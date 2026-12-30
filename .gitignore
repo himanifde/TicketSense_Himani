@@ -1,2 +1,5 @@
 /.venv
 /hello.py
+.vscode/
+__pycache__/
+*.pyc
